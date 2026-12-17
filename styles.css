@@ -9,6 +9,8 @@
   --bg-pill: #f0f2f5;
   --bg-pill-hover: #e5e8ee;
   --bg-visual: #f7f8fa;
+  --bg-glass: rgba(255, 255, 255, 0.76);
+  --hero-photo-opacity: 0.38;
   --ink: #0f1115;
   --ink-secondary: #464d5c;
   --ink-muted: #666e7e;
@@ -39,6 +41,8 @@
   --bg-pill: #1b1f27;
   --bg-pill-hover: #242934;
   --bg-visual: #101318;
+  --bg-glass: rgba(20, 23, 29, 0.78);
+  --hero-photo-opacity: 0.32;
   --ink: #f3f4f6;
   --ink-secondary: #b7bec9;
   --ink-muted: #8b93a3;
@@ -211,8 +215,53 @@ h1, h2, h3, p, ul {
 
 /* ===== HERO ===== */
 .hero {
+  position: relative;
+  overflow: hidden;
   padding: 72px 0 64px;
   border-bottom: 1px solid var(--border);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 78%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-bg::before {
+  content: "";
+  position: absolute;
+  inset: -14px;
+  background: url("./assets/polimi-hero.jpg") center 35% / cover no-repeat;
+  filter: blur(4px);
+  transform: scale(1.06);
+  opacity: var(--hero-photo-opacity);
+}
+
+.hero-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, var(--bg) 0%, rgba(255, 255, 255, 0) 48%),
+    linear-gradient(to top, var(--bg) 0%, rgba(255, 255, 255, 0) 28%),
+    linear-gradient(to bottom, var(--bg) 0%, rgba(255, 255, 255, 0) 20%);
+}
+
+[data-theme="dark"] .hero-bg::after {
+  background:
+    linear-gradient(to right, var(--bg) 0%, rgba(11, 13, 16, 0) 48%),
+    linear-gradient(to top, var(--bg) 0%, rgba(11, 13, 16, 0) 28%),
+    linear-gradient(to bottom, var(--bg) 0%, rgba(11, 13, 16, 0) 20%);
 }
 
 .status-pill {
@@ -221,7 +270,9 @@ h1, h2, h3, p, ul {
   gap: 9px;
   padding: 6px 14px;
   border-radius: var(--radius-pill);
-  background: var(--bg-elevated);
+  background: var(--bg-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--border);
   font-family: var(--font-mono);
   font-size: 12px;
@@ -288,7 +339,9 @@ h1, h2, h3, p, ul {
 }
 
 .btn-ghost {
-  background: var(--bg-elevated);
+  background: var(--bg-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border-color: var(--border);
   color: var(--ink);
 }
@@ -306,7 +359,9 @@ h1, h2, h3, p, ul {
 }
 
 .kpi-card {
-  background: var(--bg-elevated);
+  background: var(--bg-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 16px 18px;
@@ -930,6 +985,12 @@ h1, h2, h3, p, ul {
   }
   .hero {
     padding: 48px 0 44px;
+  }
+  .hero-bg {
+    width: 100%;
+  }
+  .hero-bg::before {
+    opacity: 0.22;
   }
   .section {
     padding: 50px 0;
