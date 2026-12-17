@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ludovico Odoardi — HPC &amp; Systems Software Engineer</title>
+  <meta name="description" content="Ludovico Odoardi — M.Sc. Computer Science &amp; Engineering (High-Performance Computing) at Politecnico di Milano. Parallel computing, C/C++, distributed systems, applied AI, and full-stack software engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('lo-theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+        var savedLang = localStorage.getItem('lo-lang');
+        if (savedLang === 'it' || savedLang === 'en') {
+          document.documentElement.setAttribute('lang', savedLang);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===== STICKY HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Ludovico Odoardi</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#focus" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#beyond" data-i18n="nav.beyond">Beyond</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="it" aria-pressed="false">IT</button>
+        </div>
+
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label" data-i18n="theme.label">Dark</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.status">Milan, Italy · Open to HPC, Systems &amp; SWE Roles (IT / EU / Remote)</span>
+        </div>
+
+        <h1>Ludovico Odoardi</h1>
+
+        <p class="hero-subtitle" data-i18n-html="hero.subtitle">
+          M.Sc. Computer Science &amp; Engineering student (<strong>High-Performance Computing</strong>) at <strong>Politecnico di Milano</strong>. Building parallel numerical systems, distributed software, and production AI applications.
+        </p>
+
+        <div class="hero-actions">
+          <a href="./assets/CV_Ludovico_Odoardi_EN.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span data-i18n="hero.ctaCv">Download CV (PDF)</span>
+          </a>
+          <a href="https://github.com/LudovicoOdo" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+          <a href="https://www.linkedin.com/in/ludovico-odoardi" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+          <a href="mailto:ludovicoodoardi@yahoo.it" class="btn btn-ghost" data-i18n="hero.ctaEmail">Email</a>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-value">2nd / 176</span>
+            <span class="kpi-label" data-i18n="kpi.an2dl">AN2DL Deep Learning Challenge (0.8895 F1)</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-value">&lt; 2 min</span>
+            <span class="kpi-label" data-i18n="kpi.saas">&gt;85% check-in time cut in QuickHost SaaS</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-value">M.Sc. HPC</span>
+            <span class="kpi-label" data-i18n="kpi.hpc">PoliMi · C/C++, MPI, OpenMP, CUDA</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-value" data-i18n="kpi.climbVal">National</span>
+            <span class="kpi-label" data-i18n="kpi.climb">Competitive Sport Climber in Italy</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 01 / FOCUS AREAS ===== -->
+    <section id="focus" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="focus.kicker">01 / ENGINEERING FOCUS</span>
+          <h2 data-i18n="focus.title">Core Technical Areas</h2>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card">
+            <span class="focus-index">01</span>
+            <h3 data-i18n="focus.c1Title">High-Performance &amp; Parallel Computing</h3>
+            <p data-i18n="focus.c1Desc">Low-level performance engineering in C and C++, shared/distributed memory parallelism with OpenMP and MPI, GPU acceleration with CUDA, and sparse numerical solvers.</p>
+          </article>
+
+          <article class="focus-card">
+            <span class="focus-index">02</span>
+            <h3 data-i18n="focus.c2Title">Distributed Systems &amp; Architectures</h3>
+            <p data-i18n="focus.c2Desc">Multi-client network architectures, dual RMI/TCP communication layers, resilient state synchronization, and clean modular MVC/API design.</p>
+          </article>
+
+          <article class="focus-card">
+            <span class="focus-index">03</span>
+            <h3 data-i18n="focus.c3Title">Production Software &amp; Applied AI</h3>
+            <p data-i18n="focus.c3Desc">End-to-end product engineering with Python, Flask, FastAPI, Next.js, PostgreSQL, PyTorch vision ensembles, and Gemini LLM/OCR pipelines with AES-256 security.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 / SELECTED PROJECTS ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-kicker" data-i18n="proj.kicker">02 / SELECTED PROJECTS</span>
+            <h2 data-i18n="proj.title">Engineering &amp; Research Work</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="proj.fAll">All</button>
+            <button type="button" class="filter-btn" data-filter="hpc" data-i18n="proj.fHpc">HPC &amp; Systems</button>
+            <button type="button" class="filter-btn" data-filter="ai" data-i18n="proj.fAi">AI &amp; ML</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" data-i18n="proj.fFull">Full-Stack</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: AN2DL -->
+          <article class="project-card" data-category="ai">
+            <div class="project-visual">
+              <svg viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AN2DL Vision Ensemble Pipeline Architecture">
+                <rect x="0" y="0" width="480" height="210" fill="none" />
+                <text x="20" y="26" class="svg-mono-label">VISION PIPELINE · MISSION: FLYING SPAGHETTI</text>
+                <!-- Nodes -->
+                <rect x="20" y="48" width="96" height="58" rx="8" class="svg-box" />
+                <text x="68" y="73" text-anchor="middle" class="svg-box-title">DINOv2</text>
+                <text x="68" y="90" text-anchor="middle" class="svg-box-sub">332 OOD Clean</text>
+
+                <line x1="116" y1="77" x2="138" y2="77" class="svg-arrow" />
+
+                <rect x="138" y="48" width="114" height="58" rx="8" class="svg-box svg-box-accent" />
+                <text x="195" y="73" text-anchor="middle" class="svg-box-title">7 Backbones</text>
+                <text x="195" y="90" text-anchor="middle" class="svg-box-sub">ConvNeXt · EVA · ViT</text>
+
+                <line x1="252" y1="77" x2="274" y2="77" class="svg-arrow" />
+
+                <rect x="274" y="48" width="92" height="58" rx="8" class="svg-box" />
+                <text x="320" y="73" text-anchor="middle" class="svg-box-title">24-View TTA</text>
+                <text x="320" y="90" text-anchor="middle" class="svg-box-sub">D4 + D8 Symmetry</text>
+
+                <line x1="366" y1="77" x2="388" y2="77" class="svg-arrow" />
+
+                <rect x="388" y="48" width="72" height="58" rx="8" class="svg-box svg-box-highlight" />
+                <text x="424" y="73" text-anchor="middle" class="svg-box-title">0.8895</text>
+                <text x="424" y="90" text-anchor="middle" class="svg-box-sub">#2 / 176</text>
+
+                <!-- Bottom telemetry row -->
+                <rect x="20" y="128" width="440" height="60" rx="8" class="svg-panel" />
+                <text x="36" y="152" class="svg-mono-label">DOMAIN-SHIFT AUG (+0.0318 LB) · NOISY STUDENT · STACKER V2</text>
+                <text x="36" y="172" class="svg-mono-muted">Private LB: 0.8895 · Public LB: 0.8888 · JointNLL: 0.33929 · ECE: 0.0158</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="meta-cat" data-i18n="p1.cat">Deep Learning · Computer Vision</span>
+                <span class="badge badge-award" data-i18n="p1.badge">2nd / 176 Teams · Public</span>
+              </div>
+              <h3 data-i18n="p1.title">AN2DL Challenge — Galaxy Morphology Classification</h3>
+              <p data-i18n="p1.desc">Politecnico di Milano competition (702 students, 13,249 submissions) on 10-class telescope imagery. Co-developed the modular PyTorch training pipeline and led optimization strategies across 7 foundation backbones, DINOv2 forensic outlier cleaning, optical domain-shift augmentations, Noisy Student self-training, and Grad-CAM error diagnostics.</p>
+
+              <div class="metric-row">
+                <span class="metric-pill">0.8895 Private F1</span>
+                <span class="metric-pill">+0.0599 vs Baseline</span>
+                <span class="metric-pill">ECE 0.0158</span>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">PyTorch</span>
+                <span class="tag">timm</span>
+                <span class="tag">DINOv2 / ViT</span>
+                <span class="tag">OpenCV</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="proj-date">Oct 2026 – Dec 2026</span>
+                <a href="https://github.com/gabrielemartorano04/AN2DL_TheRegressors_26-27" target="_blank" rel="noopener noreferrer" class="proj-link" data-i18n="proj.viewGithub">View on GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: QuickHost -->
+          <article class="project-card" data-category="fullstack">
+            <div class="project-visual">
+              <svg viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QuickHost SaaS Compliance Pipeline Architecture">
+                <rect x="0" y="0" width="480" height="210" fill="none" />
+                <text x="20" y="26" class="svg-mono-label">SAAS ARCHITECTURE · CONCLUDED VENTURE (FEB–MAY 2026)</text>
+
+                <rect x="20" y="48" width="96" height="58" rx="8" class="svg-box" />
+                <text x="68" y="73" text-anchor="middle" class="svg-box-title">Next.js 16</text>
+                <text x="68" y="90" text-anchor="middle" class="svg-box-sub">TypeScript UI</text>
+
+                <line x1="116" y1="77" x2="138" y2="77" class="svg-arrow" />
+
+                <rect x="138" y="48" width="106" height="58" rx="8" class="svg-box svg-box-accent" />
+                <text x="191" y="73" text-anchor="middle" class="svg-box-title">Gemini OCR</text>
+                <text x="191" y="90" text-anchor="middle" class="svg-box-sub">ID Extraction + AI</text>
+
+                <line x1="244" y1="77" x2="266" y2="77" class="svg-arrow" />
+
+                <rect x="266" y="48" width="102" height="58" rx="8" class="svg-box" />
+                <text x="317" y="73" text-anchor="middle" class="svg-box-title">Flask API</text>
+                <text x="317" y="90" text-anchor="middle" class="svg-box-sub">174-Char Export</text>
+
+                <line x1="368" y1="77" x2="390" y2="77" class="svg-arrow" />
+
+                <rect x="390" y="48" width="70" height="58" rx="8" class="svg-box" />
+                <text x="425" y="73" text-anchor="middle" class="svg-box-title">AES-256</text>
+                <text x="425" y="90" text-anchor="middle" class="svg-box-sub">PostgreSQL</text>
+
+                <rect x="20" y="128" width="440" height="60" rx="8" class="svg-panel" />
+                <text x="36" y="152" class="svg-mono-label">ALLOGGIATI WEB · ISTAT · TOURIST TAX · ICAL SYNC · 25+ LANG CONCIERGE</text>
+                <text x="36" y="172" class="svg-mono-muted">Check-in overhead: ~15 min → &lt; 2 min (&gt;85% reduction) · GDPR by Design</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="meta-cat" data-i18n="p2.cat">Co-Founder &amp; Lead Engineer · SaaS</span>
+                <span class="badge badge-muted" data-i18n="p2.badge">Concluded · Private Case Study</span>
+              </div>
+              <h3 data-i18n="p2.title">QuickHost — Short-Term Rental Compliance SaaS</h3>
+              <p data-i18n="p2.desc">Engineered a full-stack SaaS platform automating Italian short-term rental operations, iCal sync, tourist tax, and mandatory police exports (Alloggiati Web 174-char fixed-width files). Built a Gemini Vision OCR pipeline, 24/7 multilingual AI guest concierge (25+ languages), AES-256 PII encryption, 2FA, and GDPR-by-Design purging.</p>
+
+              <div class="metric-row">
+                <span class="metric-pill">~15m → &lt; 2m Check-in</span>
+                <span class="metric-pill">&gt;85% Time Saved</span>
+                <span class="metric-pill">25+ Languages</span>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Next.js 16</span>
+                <span class="tag">Gemini API</span>
+                <span class="tag">AES-256</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="proj-date">Feb 2026 – May 2026</span>
+                <span class="proj-link-muted" data-i18n="proj.privateCode">Code Private · Case Study</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: GDG AI Hack Theory68 -->
+          <article class="project-card" data-category="ai fullstack">
+            <div class="project-visual">
+              <svg viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Theory68 Metacognitive Agent Architecture">
+                <rect x="0" y="0" width="480" height="210" fill="none" />
+                <text x="20" y="26" class="svg-mono-label">GDG AI HACK 2026 · BRAYNR TRACK · OBSERVE → REASON → ACT</text>
+
+                <rect x="20" y="48" width="128" height="58" rx="8" class="svg-box" />
+                <text x="84" y="73" text-anchor="middle" class="svg-box-title">1. Observe</text>
+                <text x="84" y="90" text-anchor="middle" class="svg-box-sub">watchdog · FSRS · 768d</text>
+
+                <line x1="148" y1="77" x2="176" y2="77" class="svg-arrow" />
+
+                <rect x="176" y="48" width="128" height="58" rx="8" class="svg-box svg-box-accent" />
+                <text x="240" y="73" text-anchor="middle" class="svg-box-title">2. Reason</text>
+                <text x="240" y="90" text-anchor="middle" class="svg-box-sub">Gemini ReAct Agent</text>
+
+                <line x1="304" y1="77" x2="332" y2="77" class="svg-arrow" />
+
+                <rect x="332" y="48" width="128" height="58" rx="8" class="svg-box" />
+                <text x="396" y="73" text-anchor="middle" class="svg-box-title">3. Act</text>
+                <text x="396" y="90" text-anchor="middle" class="svg-box-sub">4 Cognitive Games</text>
+
+                <rect x="20" y="128" width="440" height="60" rx="8" class="svg-panel" />
+                <text x="36" y="152" class="svg-mono-label">PEER INSTRUCTION · HYPERCORRECTION · TABOO · FEYNMAN</text>
+                <text x="36" y="172" class="svg-mono-muted">FastAPI + Gemini Flash + text-embedding-004 + Next.js 16 / React 19</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="meta-cat" data-i18n="p3.cat">Agentic AI · Hackathon</span>
+                <span class="badge badge-accent" data-i18n="p3.badge">GDG AI Hack 2026 · Public</span>
+              </div>
+              <h3 data-i18n="p3.title">Theory68 (TOK) — Metacognitive AI Learning Agent</h3>
+              <p data-i18n="p3.desc">Built in a 24-hour hackathon (160 participants / 40 teams) hosted by GDG - PoliMi for the Braynr track. Designed a 3-layer agent monitoring notes, chats, and FSRS flashcards via watchdog, scoring what/why/how concept depth with Gemini embeddings, and triggering targeted cognitive micro-games via a ReAct agent.</p>
+
+              <div class="metric-row">
+                <span class="metric-pill">160 Participants</span>
+                <span class="metric-pill">3-Layer ReAct Loop</span>
+                <span class="metric-pill">768d Embeddings</span>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">Gemini Flash</span>
+                <span class="tag">Next.js 16</span>
+                <span class="tag">React 19</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="proj-date">May 2026</span>
+                <a href="https://github.com/AndreaFerrini3/Theory68-_GDG" target="_blank" rel="noopener noreferrer" class="proj-link" data-i18n="proj.viewGithub">View on GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Numerical Linear Algebra -->
+          <article class="project-card" data-category="hpc">
+            <div class="project-visual">
+              <svg viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Numerical Linear Algebra Sparse Solver Architecture">
+                <rect x="0" y="0" width="480" height="210" fill="none" />
+                <text x="20" y="26" class="svg-mono-label">SCIENTIFIC COMPUTING · C++ &amp; EIGEN SPARSE</text>
+
+                <rect x="20" y="48" width="130" height="58" rx="8" class="svg-box" />
+                <text x="85" y="73" text-anchor="middle" class="svg-box-title">Matrix Market</text>
+                <text x="85" y="90" text-anchor="middle" class="svg-box-sub">Sparse A · Conv 3x3</text>
+
+                <line x1="150" y1="77" x2="176" y2="77" class="svg-arrow" />
+
+                <rect x="176" y="48" width="130" height="58" rx="8" class="svg-box svg-box-accent" />
+                <text x="241" y="73" text-anchor="middle" class="svg-box-title">Iterative LIS</text>
+                <text x="241" y="90" text-anchor="middle" class="svg-box-sub">Denoise &amp; Deblur</text>
+
+                <line x1="306" y1="77" x2="332" y2="77" class="svg-arrow" />
+
+                <rect x="332" y="48" width="128" height="58" rx="8" class="svg-box" />
+                <text x="396" y="73" text-anchor="middle" class="svg-box-title">Graph Laplacian</text>
+                <text x="396" y="90" text-anchor="middle" class="svg-box-sub">Lg = Dg - Ag</text>
+
+                <rect x="20" y="128" width="440" height="60" rx="8" class="svg-panel" />
+                <text x="36" y="152" class="svg-mono-label">EIGEN/SPARSE · ITERATIVELINEARSOLVERS · SPARSECHOLESKY</text>
+                <text x="36" y="172" class="svg-mono-muted">SPD Verification · Spectral Eigenvalue / Eigenvector Decomposition</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="meta-cat" data-i18n="p4.cat">Scientific Computing · C++</span>
+                <span class="badge badge-muted" data-i18n="p4.badge">Private · PoliMi M.Sc.</span>
+              </div>
+              <h3 data-i18n="p4.title">Numerical Linear Algebra — Sparse Solvers &amp; Spectral Graph Analysis</h3>
+              <p data-i18n="p4.desc">Implemented sparse 2D convolution operators and iterative linear solvers (LIS) in C++/Eigen for grayscale image denoising and deblurring. Constructed Graph Laplacians (Lg = Dg − Ag), verified symmetry/positive-definiteness, and computed sparse spectral decompositions on social-network matrices.</p>
+
+              <div class="metric-row">
+                <span class="metric-pill">Eigen Sparse</span>
+                <span class="metric-pill">LIS Iterative</span>
+                <span class="metric-pill">Spectral Graph</span>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag">C++</span>
+                <span class="tag">Eigen</span>
+                <span class="tag">Matrix Market</span>
+                <span class="tag">Linear Solvers</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="proj-date">Oct 2025</span>
+                <span class="proj-link-muted" data-i18n="proj.coursework">PoliMi Coursework (Private Repo)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Codex Naturalis -->
+          <article class="project-card" data-category="hpc fullstack">
+            <div class="project-visual">
+              <svg viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Codex Naturalis Distributed Client Server Architecture">
+                <rect x="0" y="0" width="480" height="210" fill="none" />
+                <text x="20" y="26" class="svg-mono-label">DISTRIBUTED ARCHITECTURE · JAVA 21 · DUAL TRANSPORT</text>
+
+                <rect x="20" y="48" width="114" height="58" rx="8" class="svg-box" />
+                <text x="77" y="73" text-anchor="middle" class="svg-box-title">Clients</text>
+                <text x="77" y="90" text-anchor="middle" class="svg-box-sub">JavaFX 21 / CLI</text>
+
+                <line x1="134" y1="77" x2="168" y2="77" class="svg-arrow" />
+
+                <rect x="168" y="48" width="144" height="58" rx="8" class="svg-box svg-box-accent" />
+                <text x="240" y="73" text-anchor="middle" class="svg-box-title">RMI + TCP</text>
+                <text x="240" y="90" text-anchor="middle" class="svg-box-sub">Dual Transport Layer</text>
+
+                <line x1="312" y1="77" x2="346" y2="77" class="svg-arrow" />
+
+                <rect x="346" y="48" width="114" height="58" rx="8" class="svg-box" />
+                <text x="403" y="73" text-anchor="middle" class="svg-box-title">MVC Server</text>
+                <text x="403" y="90" text-anchor="middle" class="svg-box-sub">Lobbies &amp; Reconnect</text>
+
+                <rect x="20" y="128" width="440" height="60" rx="8" class="svg-panel" />
+                <text x="36" y="152" class="svg-mono-label">CONCURRENT LOBBIES · BROADCAST &amp; PRIVATE CHAT · RESILIENCE</text>
+                <text x="36" y="172" class="svg-mono-muted">Java 21 · Maven · JUnit 4 Test Suites · UML Specifications</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="meta-cat" data-i18n="p5.cat">Distributed Systems · Java</span>
+                <span class="badge badge-muted" data-i18n="p5.badge">Private · B.Sc. Capstone</span>
+              </div>
+              <h3 data-i18n="p5.title">Codex Naturalis — Distributed Multiplayer Board Game</h3>
+              <p data-i18n="p5.desc">Politecnico di Milano Software Engineering capstone. Architected a distributed MVC multiplayer board game supporting concurrent lobbies, broadcast and private chat, and client reconnection resilience across dual network protocols (Java RMI and TCP Sockets) and dual UIs (JavaFX 21 GUI and Unicode CLI).</p>
+
+              <div class="metric-row">
+                <span class="metric-pill">RMI + TCP</span>
+                <span class="metric-pill">JavaFX + CLI</span>
+                <span class="metric-pill">JUnit 4 Verified</span>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag">Java 21</span>
+                <span class="tag">JavaFX</span>
+                <span class="tag">Java RMI</span>
+                <span class="tag">TCP Sockets</span>
+                <span class="tag">Maven</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="proj-date">Mar 2024 – Jul 2024</span>
+                <span class="proj-link-muted" data-i18n="proj.capstone">B.Sc. Capstone (Private Repo)</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 / ACADEMIC PATH ===== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="edu.kicker">03 / ACADEMIC PATH</span>
+          <h2 data-i18n="edu.title">Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date" data-i18n="edu.mscDate">Sept 2025 – Expected 2028</span>
+              <span class="timeline-badge" data-i18n="edu.mscBadge">M.Sc. · HPC Track</span>
+            </div>
+            <div class="timeline-content">
+              <h3 data-i18n="edu.mscTitle">M.Sc. in Computer Science and Engineering</h3>
+              <p class="timeline-inst">Politecnico di Milano · Milan, Italy</p>
+              <p data-i18n="edu.mscDesc">Specialization in High-Performance Computing (HPC), parallel architectures, and large-scale computational systems.</p>
+              <div class="coursework-box">
+                <span class="coursework-label" data-i18n="edu.coursesLabel">Key Coursework:</span>
+                <span data-i18n="edu.mscCourses">Parallel Computing · Advanced Computer Architectures · Distributed Systems · Numerical Linear Algebra · Artificial Neural Networks &amp; Deep Learning</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">Sept 2020 – Mar 2026</span>
+              <span class="timeline-badge" data-i18n="edu.bscBadge">B.Sc. · Completed</span>
+            </div>
+            <div class="timeline-content">
+              <h3 data-i18n="edu.bscTitle">B.Sc. in Computer Science and Engineering</h3>
+              <p class="timeline-inst">Politecnico di Milano · Milan, Italy</p>
+              <p data-i18n="edu.bscDesc">Foundations in algorithms and data structures, operating systems, computer architectures, relational databases, and distributed software engineering.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 / TECHNICAL TOOLKIT & BEYOND ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="skills.kicker">04 / TECHNICAL TOOLKIT</span>
+          <h2 data-i18n="skills.title">Skills &amp; Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 data-i18n="skills.s1">Languages</h3>
+            <div class="chip-group">
+              <span class="chip">C</span>
+              <span class="chip">C++</span>
+              <span class="chip">Python</span>
+              <span class="chip">Java</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">SQL</span>
+              <span class="chip">Bash</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="skills.s2">HPC &amp; Systems</h3>
+            <div class="chip-group">
+              <span class="chip">MPI</span>
+              <span class="chip">OpenMP</span>
+              <span class="chip">CUDA</span>
+              <span class="chip">Eigen</span>
+              <span class="chip">Linux</span>
+              <span class="chip">Git</span>
+              <span class="chip">LaTeX</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="skills.s3">AI, Backend &amp; Security</h3>
+            <div class="chip-group">
+              <span class="chip">PyTorch</span>
+              <span class="chip">Flask</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">Next.js</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">Google Gemini API</span>
+              <span class="chip">AES-256 Encryption</span>
+              <span class="chip">GDPR by Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beyond" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="beyond.kicker">05 / BEYOND ENGINEERING</span>
+          <h2 data-i18n="beyond.title">Athletics, Music &amp; Domain Background</h2>
+        </div>
+
+        <div class="beyond-grid">
+          <article class="beyond-card">
+            <span class="beyond-tag" data-i18n="beyond.b1Tag">Sport · National Level</span>
+            <h3 data-i18n="beyond.b1Title">Competitive Sport Climber</h3>
+            <p data-i18n="beyond.b1Desc">Competed at national level across Italy, cultivating high-pressure decision-making, tactical route reading, and structured long-term performance planning.</p>
+          </article>
+
+          <article class="beyond-card">
+            <span class="beyond-tag" data-i18n="beyond.b2Tag">Conservatorio · 3rd Year Triennio</span>
+            <h3 data-i18n="beyond.b2Title">Classical Piano — Conservatorio "Luisa D'Annunzio"</h3>
+            <p data-i18n="beyond.b2Desc">Completed academic classical piano studies in Pescara through the 3rd year of the conservatory degree, reinforcing analytical discipline and daily precision.</p>
+          </article>
+
+          <article class="beyond-card">
+            <span class="beyond-tag">Pescara · 2024 – 2025</span>
+            <h3 data-i18n="beyond.b3Title">Insurance Operations &amp; IVASS Regulatory Study</h3>
+            <p data-i18n="beyond.b3Desc">Supported risk assessment, policy documentation, and client operations while completing the full Italian IVASS (RUI) regulatory curriculum.</p>
+          </article>
+
+          <article class="beyond-card">
+            <span class="beyond-tag" data-i18n="beyond.b4Tag">Communication</span>
+            <h3 data-i18n="beyond.b4Title">Languages</h3>
+            <ul class="lang-list">
+              <li><strong data-i18n="beyond.itName">Italian</strong> — <span data-i18n="beyond.itLevel">Native</span></li>
+              <li><strong data-i18n="beyond.enName">English</strong> — <span data-i18n="beyond.enLevel">B2 (certified via Politecnico di Milano)</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Contact CTA -->
+        <div class="cta-banner">
+          <div>
+            <span class="section-kicker" data-i18n="cta.kicker">GET IN TOUCH</span>
+            <h2 data-i18n="cta.title">Open to HPC, Systems &amp; Software Engineering Opportunities</h2>
+            <p data-i18n="cta.desc">Available for internships and graduate/junior roles in Italy, Europe, or remote.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="mailto:ludovicoodoardi@yahoo.it" class="btn btn-primary">ludovicoodoardi@yahoo.it</a>
+            <a href="./assets/CV_Ludovico_Odoardi_EN.pdf" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="hero.ctaCv">Download CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Ludovico Odoardi · Milan, Italy</span>
+      <div class="footer-links">
+        <a href="https://github.com/LudovicoOdo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ludovico-odoardi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:ludovicoodoardi@yahoo.it">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
