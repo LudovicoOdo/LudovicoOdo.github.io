@@ -470,6 +470,19 @@ h1, h2, h3, p, ul {
   height: auto;
 }
 
+.project-visual-photo {
+  padding: 0;
+  aspect-ratio: 480 / 210;
+  overflow: hidden;
+}
+
+.project-visual-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .svg-mono-label {
   font-family: var(--font-mono);
   font-size: 9.5px;
